@@ -128,6 +128,8 @@ Generate a strong JWT secret with PowerShell:
 
 Do not commit real secrets. The `server/.env` file is ignored by Git.
 
+Using the email set in `ADMIN_EMAIL`, create an account through the registration page to receive administrator access.
+
 ### Frontend: `client/.env.local`
 
 Create `client/.env.local`:
