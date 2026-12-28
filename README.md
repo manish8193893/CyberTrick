@@ -108,6 +108,7 @@ PORT=8000
 JWT_SECRET=replace_with_a_long_random_secret
 CLIENT_URL=http://localhost:3000
 ADMIN_EMAIL=admin@example.com
+--Using the email set in `ADMIN_EMAIL`, create an account through the registration page to receive administrator access.
 NODE_ENV=development
 ```
 
@@ -128,7 +129,7 @@ Generate a strong JWT secret with PowerShell:
 
 Do not commit real secrets. The `server/.env` file is ignored by Git.
 
-Using the email set in `ADMIN_EMAIL`, create an account through the registration page to receive administrator access.
+
 
 ### Frontend: `client/.env.local`
 
